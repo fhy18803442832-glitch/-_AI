@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html lang="ko">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>마음친구 AI</title>
+
+<style>
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  background: #f7f0fa;
+
+  text-align: center;
+
+  padding: 40px 15px;
+
+}
+
+.container {
+
+  max-width: 550px;
+
+  margin: auto;
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+}
+
+h1 { color: #9879b8; }
+
+input {
+
+  width: 90%;
+
+  padding: 12px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 10px;
+
+}
+
+button {
+
+  padding: 12px 20px;
+
+  margin-top: 12px;
+
+  background: #9879b8;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+}
+
+#answer {
+
+  margin-top: 20px;
+
+  line-height: 1.8;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>마음친구 ♡</h1>
+
+  <h3>오늘 하루도 수고했어요.</h3>
+
+  <p>무슨 일이 있었나요? 편하게 이야기해 주세요.</p >
+
+  <input id="message" placeholder="오늘의 감정을 입력해 주세요">
+
+  <br>
+
+  <button onclick="comfort()">위로받기</button>
+
+  <div id="answer"></div>
+
+</div>
+
+<script>
+
+function comfort() {
+
+  const message = document.getElementById("message").value;
+
+  const answer = document.getElementById("answer");
+
+  if (!message.trim()) {
+
+    answer.innerText = "조금이라도 이야기해 줄래요?";
+
+    return;
+
+  }
+
+  answer.innerText =
+
+    "당신의 이야기를 들려줘서 고마워요. " +
+
+    "많이 힘들었겠어요. 지금 당장 모든 것을 해결하지 않아도 괜찮아요. " +
+
+    "오늘은 자신에게 조금 더 다정해져도 돼요. ♡";
+}
+</script>
+</body>
+</html>
